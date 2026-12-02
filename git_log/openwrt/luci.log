@@ -1,9 +1,9 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/cb87fe60e1e2e052af36a93647f2264577829e0a...0ffd555907816f80174842f2387e42ccb81d7167)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/0ffd555907816f80174842f2387e42ccb81d7167...a3a5e96149f527eebdb40e7ef50d7f78ce27e2f2)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-0ffd555907|Valentin Berezhnoy|Mon Nov 23 07:18:54 2026 +0200|luci-mod-network: add acs_exclude_dfs option
+a3a5e96149|Dirk Brenken|Fri Nov 27 21:38:06 2026 +0100|luci-app-banip: update 1.9.2-2
 </details>

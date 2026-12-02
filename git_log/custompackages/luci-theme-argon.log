@@ -1,0 +1,9 @@
+<details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/5d6a6e8b86ea9aee0f3cbb9637f9140414153a45...8897bca0da72cc56adc3099d33851da144adfe63)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+8897bca|jerrykuku|Tue Dec 1 09:42:03 2026 +0000|fix(theme): stabilize sidebar layout and restore default highlights
+</details>
