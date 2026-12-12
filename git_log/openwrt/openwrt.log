@@ -1,25 +1,25 @@
 <details> <summary> <b>openwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/1ae48a30b49e7bce0b4df7b0b3982ab5b2adbe11...e48fa23abf3592dd73705eaba9b3634d70145388)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/openwrt/compare/e48fa23abf3592dd73705eaba9b3634d70145388...ebdd32233083eec876ee2d7a48e1839aee5ef426)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-e48fa23abf|Andrii Kuiukoff|Tue Jun 23 20:01:03 2026 +0300|mediatek: comfast cf-wr632ax: add all-in-UBI layout
-87d83d898a|Ryan Leung|Wed Sep 9 20:46:36 2026 +0800|mediatek: filogic: comfast cf-wr632ax: replace label with openwrt,netdev-name
-06f522e5a7|Ryan Leung|Sun Jul 26 00:35:43 2026 +0800|mediatek: filogic: comfast cf-wr632ax: add fan tachometer & increase PWM period
-f5f7a6ec65|Christopher Hill|Thu Nov 5 22:13:03 2026 -0500|hostapd: fix GTK rekey on dynamic VLANs
-08b033cbb6|Oldřich Jedlička|Sat Nov 21 23:19:28 2026 +0100|hostapd: backport the VLAN of the PSK on FT-PSK roaming
-3c6af93e2b|Christopher Griffin|Wed Nov 11 00:24:03 2026 -0600|hostapd: ucode: don't crash in set_bss_order() on a BSS that is gone
-1197f93eaa|Felix Fietkau|Fri Oct 2 09:42:42 2026 +0200|hostapd: ubus bss_transition_request frees its neighbour report buffer
-579d11e69e|Felix Fietkau|Fri Oct 2 09:40:35 2026 +0200|hostapd: ubus bss_transition_request refuses values its fields cannot hold
-8f4d5401b3|Felix Fietkau|Tue Sep 29 07:36:36 2026 +0200|hostapd: ubus: drop the bans of a BSS that goes away
-535f934cd4|Felix Fietkau|Tue Sep 29 07:35:18 2026 +0200|hostapd: ubus: count a reference only for a BSS object that was added
-318cdbe8c0|Felix Fietkau|Tue Sep 29 07:35:18 2026 +0200|hostapd: ubus: count a reference only for a BSS object that was added
-f02d0676ab|Felix Fietkau|Wed Sep 2 04:00:58 2026 +0200|hostapd: stop building the MBO transition IE from uninitialised values
-72437d2194|Felix Fietkau|Fri Jul 10 13:58:10 2026 +0200|hostapd: ucode: fix per-station PSK list parsing in sta_auth
-2518b6b01b|Yalei Zang|Fri Nov 20 17:23:22 2026 +0800|airoha: fix TX fragment loop handling
-162cec8702|Chris van Oijen|Sun Oct 11 00:46:53 2026 +0200|ipq40xx: include TP-Link Deco M5 board data
+ebdd322330|Alfonso Gamboa|Thu Dec 3 13:39:14 2026 -0800|airoha: an7581: wire Serdes ports to the SCU PHY provider
+5f5a3805f9|Christian Marangi|Tue Dec 1 23:30:34 2026 +0100|airoha: an7581: replace USB patch with upstream version
+d80caea873|Christoph Krapp|Wed Dec 2 21:36:44 2026 +0100|ramips: fix compatible of Wavlink WL-WN531G3-A2
+6a86e76c4d|Hauke Mehrtens|Thu Dec 10 03:05:04 2026 +0100|dropbear: fix authentication checks for root
+d8db73cb91|Hauke Mehrtens|Thu Dec 10 02:53:42 2026 +0100|dropbear: update to 2026.95
+c2b6e7b2c0|Hannu Nyman|Sun Dec 6 17:25:17 2026 +0200|dropbear: enable P-384 by default and prefer it over P-256
+2426823322|Florian Eckert|Wed Aug 12 08:00:23 2026 +0200|dropbear: enable ECDSA by default for backward compatibility
+450a695517|Konstantin Demin|Mon Aug 3 14:00:35 2026 +0300|dropbear: bump to 2026.94
+7682f27726|Julius Bairaktaris|Sun Aug 2 00:20:49 2026 +0200|dropbear: drop obsolete rsa-sha2-256 pubkey patch
+4fc8df49f6|Konstantin Demin|Thu Jul 9 14:07:20 2026 +0300|dropbear: bump to 2026.92
+bc3c7dab5b|Konstantin Demin|Tue May 19 16:38:13 2026 +0300|dropbear: bump to 2026.91
+6f0f5cfefb|Alexander Vickberg|Wed Oct 28 01:52:15 2026 +0000|kernel: qca8k: make MAC_PWR_SEL configurable from DT
+35d7dda864|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|ipq806x: set qca8k MAC_PWR_SEL per board
+d8d5096142|Alexander Vickberg|Wed Oct 28 01:52:14 2026 +0000|ipq806x: restore pre-DSA RGMII RX delay
+4abcf4d374|Guilherme Cardoso|Wed Oct 28 01:52:14 2026 +0000|kernel: qca8k: document MAC_PWR_SEL voltage flags
 
 
 </details>
