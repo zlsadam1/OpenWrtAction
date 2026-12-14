@@ -1,7 +1,7 @@
 #!/bin/bash
 source $GITHUB_WORKSPACE/compile_script/main_and_feeds_url.sh
 release_tag=$1
-git_folders=(openwrt immortalwrt lede feeds custompackages)
+git_folders=(immortalwrt feeds custompackages)
 
 cd $GITHUB_WORKSPACE
 
@@ -19,7 +19,7 @@ echo "[![](https://img.shields.io/github/downloads/${GITHUB_REPOSITORY:-zlsadam1
 
 echo "">> release.txt
 echo "## Source Code Information">> release.txt
-echo "[![](https://img.shields.io/badge/source-openwrt_25.12-green?logo=openwrt&logoColor=green&style=flat-square)](https://github.com/openwrt/openwrt) [![](https://img.shields.io/badge/source-immortalwrt_25.12-green?logo=openwrt&logoColor=green&style=flat-square)](https://github.com/immortalwrt/immortalwrt) [![](https://img.shields.io/badge/source-lean_SNAPSHOT-green?logo=openwrt&logoColor=green&style=flat-square)](https://github.com/coolsnowwolf/lede)">> release.txt
+echo "[![](https://img.shields.io/badge/source-immortalwrt_25.12-green?logo=openwrt&logoColor=green&style=flat-square)](https://github.com/immortalwrt/immortalwrt)">> release.txt
 echo "">>release.txt
 echo "## Build Information">> release.txt
 
