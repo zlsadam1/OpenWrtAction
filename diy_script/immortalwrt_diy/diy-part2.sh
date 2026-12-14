@@ -104,7 +104,11 @@ sed -i 's/192.168.1.1/10.10.0.253/g' package/base-files/files/bin/config_generat
 
 # inject download package
 mkdir -p dl
-cp -r $PATCHES_SRC_DIR/library/* ./dl/
+if [ -d "$PATCHES_SRC_DIR/library" ]; then
+    cp -r $PATCHES_SRC_DIR/library/* ./dl/
+else
+    echo "library/ 已移除，跳过离线包注入（make download 会正常联网拉取）"
+fi
 
 # inject world-50m.json to banip data
 mkdir -p ./feeds/luci/applications/luci-app-banip/htdocs/luci-static/resources/view/banip/

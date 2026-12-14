@@ -108,7 +108,7 @@ Func_Copy_Backgroundfiles() {
     # Func_LogMessage "开始执行背景文件生成脚本" "Start executing copy background files script"
     # sleep 1s
 
-    # bash ../OpenWrtAction/compile_script/step04_copy_backgroundfiles.sh "$is_wsl2op" "$platform"
+    # 背景素材脚本 step04_copy_backgroundfiles.sh 已随 source/ 一并移除
 
     # Func_LogSuccess "背景文件生成脚本执行完成" "copy background files script execution completed"
     # sleep 2s
