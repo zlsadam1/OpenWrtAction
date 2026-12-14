@@ -70,7 +70,6 @@ echo "DiY script part 3: is Completed"
 #     package/custom_packages/luci-theme-aurora/compile \
 #     package/custom_packages/luci-theme-kucat/compile \
 #     package/custom_packages/luci-theme-material3/compile \
-#     package/custom_packages/mosdns/luci-app-mosdns/compile \
 #     package/custom_packages/netspeedtest/luci-app-netspeedtest/compile
     
 # else
@@ -90,7 +89,6 @@ echo "DiY script part 3: is Completed"
 #     package/custom_packages/luci-theme-aurora/compile \
 #     package/custom_packages/luci-theme-kucat/compile \
 #     package/custom_packages/luci-theme-material3/compile \
-#     package/custom_packages/mosdns/luci-app-mosdns/compile \
 #     package/custom_packages/netspeedtest/luci-app-netspeedtest/compile
 # fi
 

@@ -50,7 +50,6 @@ clone_custom_packages () {
     # 该主题 Makefile 使用相对路径 ../../luci.mk, 在 package/custom_packages 下无法找到, 改为 feeds 中的路径
     # sed -i 's#^include[[:blank:]]\+\.\./\.\./luci\.mk#include $(TOPDIR)/feeds/luci/luci.mk#' "${path}luci-theme-ctmodem/luci-theme-ctmodem/Makefile"
 
-    git clone https://github.com/sbwml/luci-app-mosdns -b v5 ${path}mosdns
 
     git clone https://github.com/sirpdboy/netspeedtest.git ${path}netspeedtest
 
