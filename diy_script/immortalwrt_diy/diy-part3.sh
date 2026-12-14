@@ -47,10 +47,6 @@ echo "修正相关package的hash值"
 # make package/custom_packages/openwrt-smartdns/check FIXUP=1 V=s
 # -------------------------end-smartdns----------------------------------
 
-# -------------------------shadowsocksr-libev----------------------------------
-# make package/feeds/passwall_packages/shadowsocksr-libev/download -j8
-# make package/feeds/passwall_packages/shadowsocksr-libev/check FIXUP=1 V=s
-# -------------------------end-shadowsocksr-libev----------------------------------
 echo "修正完成"
 
 
@@ -61,7 +57,6 @@ echo "DiY script part 3: is Completed"
 #   make -j$(nproc) V=s \
 #     package/feeds/passwall/luci-app-passwall/compile \
 #     package/feeds/passwall2/luci-app-passwall2/compile \
-#     package/feeds/helloworld/luci-app-ssr-plus/compile \
 #     package/feeds/OpenClash/luci-app-openclash/compile \
 #     package/feeds/nikki/luci-app-nikki/compile \
 #     package/custom_packages/luci-app-alpha-config/compile \
@@ -82,7 +77,6 @@ echo "DiY script part 3: is Completed"
 #   make -j$(nproc) \
 #     package/feeds/passwall/luci-app-passwall/compile \
 #     package/feeds/passwall2/luci-app-passwall2/compile \
-#     package/feeds/helloworld/luci-app-ssr-plus/compile \
 #     package/feeds/OpenClash/luci-app-openclash/compile \
 #     package/feeds/nikki/luci-app-nikki/compile \
 #     package/custom_packages/luci-app-alpha-config/compile \
