@@ -99,7 +99,7 @@ platform_immortalwrt.sh, platform_function.sh, wsl2op.sh  local WSL build helper
 ## Default network settings
 
 ```
-1. Address : 10.10.0.253
+1. Address : 192.168.101.1 (subnet 192.168.101.0/24)
 2. User    : root
 3. Password: none
 ```

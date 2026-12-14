@@ -99,7 +99,7 @@ platform_immortalwrt.sh、platform_function.sh、wsl2op.sh  本地 WSL 编译脚
 ## 默认网络参数
 
 ```
-1. 默认地址：10.10.0.253
+1. 默认地址：192.168.101.1（网段 192.168.101.0/24）
 2. 默认账户：root
 3. 默认密码：无
 ```
