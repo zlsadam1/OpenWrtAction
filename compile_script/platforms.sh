@@ -1,16 +1,7 @@
 #!/bin/bash
 
-source_code_platforms=(openwrt immortalwrt lede)
-
-openwrt_value='{
-  "REPO_URL": "https://github.com/openwrt/openwrt.git",
-  "REPO_BRANCH": "openwrt-25.12",
-  "CONFIGS": "config/openwrt_config",
-  "DIY_P1_SH": "diy_script/openwrt_diy/diy-part1.sh",
-  "DIY_P2_SH": "diy_script/openwrt_diy/diy-part2.sh",
-  "DIY_P3_SH": "diy_script/openwrt_diy/diy-part3.sh",
-  "DIY_P4_SH": "diy_script/openwrt_diy/diy-part4.sh"
-}'
+# 只构建 R66S：immortalwrt 与 lede 两个源码各出一个 R66S 固件
+source_code_platforms=(immortalwrt lede)
 
 immortalwrt_value='{
   "REPO_URL": "https://github.com/immortalwrt/immortalwrt.git",
@@ -30,7 +21,8 @@ lede_value='{
   "DIY_P3_SH": "diy_script/lean_diy/diy-part3.sh"
 }'
 
-openwrt_platforms=(X86)
+# openwrt 源已移出构建列表；空数组保留，兼容 step01/step02 按平台名取数组的分支写法
+openwrt_platforms=()
 immortalwrt_platforms=(R66S)
 lede_platforms=(R66S)
 

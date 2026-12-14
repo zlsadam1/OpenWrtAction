@@ -192,7 +192,10 @@ jobs:
           DEBIAN_FRONTEND: noninteractive
         run: |
           sudo -E apt-get -qq update
-          sudo -E apt-get -qq install $(curl -fsSL https://github.com/smallprogram/OpenWrtAction/raw/main/diy_script/${{ matrix.source_code_platform }}_dependence)
+          # 读取本仓库内的依赖清单，避免 fork 后仍去拉上游仓库（读不到时按本仓库 raw 地址兜底）
+          DEP_FILE="$GITHUB_WORKSPACE/diy_script/${{ matrix.source_code_platform }}_dependence"
+          PKGS=$(cat "$DEP_FILE" 2>/dev/null || curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/diy_script/${{ matrix.source_code_platform }}_dependence")
+          sudo -E apt-get -qq install $PKGS
 
       - name: Initialization Directory
         working-directory: /workdir
@@ -285,7 +288,7 @@ jobs:
 
           REPO_OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
           PLATFORM_NAME=$(echo "${{ matrix.source_code_platform }}-${{ matrix.platform }}" | tr '[:upper:]' '[:lower:]')
-          IMAGE_NAME="ghcr.io/smallprogram/openwrt-base-cache-$PLATFORM_NAME:latest"
+          IMAGE_NAME="ghcr.io/${REPO_OWNER}/openwrt-base-cache-$PLATFORM_NAME:latest"
           
           if docker pull $IMAGE_NAME; then
             echo "==== 发现缓存，开始极速提取 ===="
@@ -443,7 +446,7 @@ jobs:
           df -hT
           REPO_OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
           PLATFORM_NAME=$(echo "${{ matrix.source_code_platform }}-${{ matrix.platform }}" | tr '[:upper:]' '[:lower:]')
-          IMAGE_NAME="ghcr.io/smallprogram/openwrt-base-cache-$PLATFORM_NAME:latest"
+          IMAGE_NAME="ghcr.io/${REPO_OWNER}/openwrt-base-cache-$PLATFORM_NAME:latest"
 
           docker build -t $IMAGE_NAME .
           docker push $IMAGE_NAME

@@ -85,7 +85,7 @@ jobs:
         delete-untagged: true
         packages: openwrt-base-cache*
         expand-packages: true
-        token: ${{ secrets.MY_SECRET_PAT }}
+        token: ${{ secrets.MY_SECRET_PAT || github.token }}
     
     - name: Stateful Lifecycle Check
       id: lifecycle_check
@@ -97,7 +97,7 @@ jobs:
         
     - name: Trigger build
       if: steps.cacheHash.outputs.cache-hit != 'true'
-      uses: peter-evans/repository-dispatch@main
+      uses: peter-evans/repository-dispatch@v4
       with:
         token: ${{ github.token }}
         event-type: openwrt_source_update_v6
