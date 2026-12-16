@@ -561,6 +561,8 @@ jobs:
 
       - name: Checkpoint Cache (Save Base to GHCR)
         if: steps.matrix_status.outputs.status != 'success' && steps.compile_base.outcome == 'success'
+        # 缓存存档只是加速手段，失败不应让整次编译（固件已编完）判红
+        continue-on-error: true
         run: |
           echo "==== 智能探测 Base 是否更新 ===="
           cd /workdir
@@ -639,17 +641,33 @@ jobs:
           IMAGE_NAME="ghcr.io/${REPO_OWNER}/openwrt-base-cache-$PLATFORM_NAME:latest"
 
           docker build -t $IMAGE_NAME .
-          docker push $IMAGE_NAME
-          echo "✅ 分块多层缓存推送完毕！"
 
-          # 清理临时数据文件
+          # 多 GB 的分块镜像上传 GHCR 偶发超时/断流，重试 3 次
+          PUSH_OK=0
+          for i in 1 2 3; do
+              echo "==== docker push 第 $i 次尝试 ===="
+              if docker push $IMAGE_NAME; then
+                  PUSH_OK=1
+                  break
+              fi
+              echo "⚠️ 推送失败，10 秒后重试..."
+              sleep 10
+          done
+
+          # 无论推送成败都清理临时数据，避免残留分块占满磁盘影响后续固件编译
           echo "==== 清理临时数据文件 ===="
           rm -rf layer* Dockerfile
-          docker rmi $IMAGE_NAME -f
-          docker builder prune -a -f
-          docker system prune -a -f
+          docker rmi $IMAGE_NAME -f || true
+          docker builder prune -a -f || true
+          docker system prune -a -f || true
           echo "✅ 清理临时数据文件完毕！"
           df -hT
+
+          if [ "$PUSH_OK" -ne 1 ]; then
+              echo "::warning title=缓存推送失败::GHCR 缓存 3 次推送均失败，本次不更新缓存（不影响固件编译与 Release 上传）"
+              exit 0
+          fi
+          echo "✅ 分块多层缓存推送完毕！"
 
       - name: Download Package
         continue-on-error: true
