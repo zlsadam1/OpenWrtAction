@@ -1,0 +1,9 @@
+<details> <summary> <b>luci-theme-carbon new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/mrjoechen/luci-theme-carbon/compare/a65c3a75c9db68d7dabb62a1e9b34a0fb730e846...4e89827f5a4bb8cd28951105286149c4ae5380f3)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+4e89827|mrjoechen|Wed Dec 16 23:52:53 2026 +0800|fix(topology): pair policy-routed PPPoE uplinks with IPv6 companions (#35)
+</details>
